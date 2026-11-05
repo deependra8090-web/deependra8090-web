@@ -23,8 +23,10 @@
 * 📫 Reach me at **[deependr9433@gmail.com](mailto:deependr9433@gmail.com)**
 
 ### 🛠️ Tech Stack
+**Languages::** C++, JavaScript,TypeScript,Sql, HTML, CSS
+<br>
 
-**Frontend:** React.js, JavaScript,TypeScript, HTML, CSS, Tailwind CSS
+**Frontend:** React.js, Next.js, Tailwind CSS
 <br>
 **Backend:** Node.js, Express.js, REST APIs
 <br>
