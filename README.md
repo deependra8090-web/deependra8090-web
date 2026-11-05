@@ -25,7 +25,6 @@
 ### 🛠️ Tech Stack
 **Languages::** C++, JavaScript,TypeScript,Sql, HTML, CSS
 <br>
-
 **Frontend:** React.js, Next.js, Tailwind CSS
 <br>
 **Backend:** Node.js, Express.js, REST APIs
