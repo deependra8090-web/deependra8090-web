@@ -66,7 +66,7 @@
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,react,nodejs,express,nextjs,tailwind,mongodb,git,github,firebase" />
+<img src="https://skillicons.dev/icons?i=cpp,js,ts,html,css,react,nextjs,tailwind,nodejs,express,mongodb,mysql,postgres,git,github,vscode,postman" />
 
 </p>
 
