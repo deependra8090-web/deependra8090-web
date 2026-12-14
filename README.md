@@ -53,7 +53,20 @@ I'm a **Final-year B.Tech Information Technology student** and an aspiring Full 
 
 🔗 [Live Demo](https://inter-link-wog9.vercel.app/) | [GitHub Repository](https://github.com/deependra8090-web/InterLink)
 
-### 2. BackToYou – Lost and Found Management System
+### 2. Online Hostel Leave Management Portal
+
+- Implemented JWT-based authentication with protected routes and centralized session management using React Context.
+- Developed profile management and change-password functionality with frontend validation and REST API integration.
+- Contributed to backend authentication APIs using Express.js, implementing route handlers, controller-service logic, and JWT authentication middleware.
+- Improved form usability through simplified field interactions and validation messages; collaborated through GitHub code reviews.
+
+**Tech Stack:** React.js, Next.js, TypeScript, Node.js, Express.js, MongoDB, JWT, REST APIs
+
+🔗 [GitHub Repository](https://github.com/Cybernerd1/hostelLeave) | [Live Site](https://hostelleave.vercel.app/)
+
+
+
+### 3. BackToYou – Lost and Found Management System
 
 - Developed a platform for reporting and searching lost and found items.
 - Implemented location-based item discovery and search functionality.
@@ -63,17 +76,7 @@ I'm a **Final-year B.Tech Information Technology student** and an aspiring Full 
 
 🔗 [Live Demo](https://back-to-you-xe9m.vercel.app/) | [GitHub Repository](https://github.com/deependra8090-web/BackToYou)
 
-### 3. Vishwas Sweets – E-commerce Platform
 
-- Developed a full-stack e-commerce platform for online sweet ordering.
-- Implemented secure authentication and admin functionality.
-- Integrated Razorpay payments and Cloudinary image management.
-
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Tailwind CSS, Razorpay
-
-🔗 [Live Demo](https://vishwas-sweets.vercel.app/)
-
----
 
 ## 📊 GitHub Statistics
 
