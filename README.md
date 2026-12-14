@@ -36,31 +36,9 @@ I'm a **Final-year B.Tech Information Technology student** and an aspiring Full 
 ## 🛠️ Technical Skills
 
 **Programming Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,js,ts" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,js,ts,html,css,react,nextjs,tailwind,nodejs,express,mongodb,mysql,postgres,git,github,postman,vscode" />
 </p>
-
-**Frontend Development**
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
-</p>
-
-**Backend Development**
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-**Databases**
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
-</p>
-
-**Tools & Technologies**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
-</p>
-
----
 
 ## 🚀 Featured Projects
 
@@ -120,14 +98,6 @@ I'm a **Final-year B.Tech Information Technology student** and an aspiring Full 
 
 ---
 
-## 🏆 Achievements & Certifications
-
-- 🏅 Ranked **5th** in HackOClock 24-Hour National Hackathon.
-- 📜 HackerRank Problem Solving (Intermediate) Certification.
-- 📜 HackerRank SQL (Intermediate) Certification.
-- 📜 HackerRank DSA Certification.
-
----
 
 ## 📄 Resume
 
