@@ -62,7 +62,7 @@ I'm a **Final-year B.Tech Information Technology student** and an aspiring Full 
 
 **Tech Stack:** React.js, Next.js, TypeScript, Node.js, Express.js, MongoDB, JWT, REST APIs
 
-🔗 [GitHub Repository](https://github.com/Cybernerd1/hostelLeave) | [Live Site](https://hostelleave.vercel.app/)
+🔗 [Live Demo](https://hostelleave.vercel.app/) | [GitHub Repository](https://github.com/Cybernerd1/hostelLeave)
 
 
 
