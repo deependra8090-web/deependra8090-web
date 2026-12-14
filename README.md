@@ -105,7 +105,7 @@ I'm a **Final-year B.Tech Information Technology student** and an aspiring Full 
 ## 📄 Resume
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1naykEEzMlr79vsA4hp63C5Yz0TK58ZJ4/view?usp=sharing">
+  <a href="https://drive.google.com/file/d/1giQ5p2bjhpqgxD4YvnFE_FUrNupg5wIT/view?usp=sharing">
     <img src="https://img.shields.io/badge/View_My_Resume-0077B5?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
   </a>
 </p>
